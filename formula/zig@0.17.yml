@@ -1,6 +1,6 @@
 summary: A general-purpose programming language and toolchain for maintaining robust, optimal and reusable software
 webpage: https://ziglang.org/
-bin-url: https://ziglang.org/download/0.17.0/zig-powerpc64le-linux-0.17.0.tar.xz
-bin-sha: 731e2887e66fff41fdc34f7fd9d8afa814d86d7426f5827805f8854b2977684b
-version: 0.17.0
+bin-url: https://ziglang.org/download/0.17.1/zig-powerpc64le-linux-0.17.1.tar.xz
+bin-sha: f06911010b44fa4fdd8e8775669acf499310ff18e209bb392f2eb2428dccc05e
+version: 0.17.1
 unpackd: bin
